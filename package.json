@@ -1,0 +1,1 @@
+{ "name": "eltake-cloud", "version": "1.0.0", "private": true, "description": "لوحة تحكم كافيه التاكي عن بعد", "engines": { "node": ">=18" } }
